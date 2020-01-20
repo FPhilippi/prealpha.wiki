@@ -8,31 +8,31 @@ prealpha should run stable, with most exceptional conditions being handled. The 
 
 4 Unknown Element - currently supported are H, F, N, O, C, S, P, Li and X as drude particles.
 
-5 general.inp is not correctly formatted
+5 The general input file is not correctly formatted
 
 6 couldn't allocate memory in initialise_molecular
 
-7 molecular.inp is not correctly formatted
+7 molecular input file is not correctly formatted
 
 8 couldn't deallocate memory in finalise_molecular
 
 9 couldn't find trajectory file
 
-10 mismatch in atom number
+10 mismatch in atom number between molecular input file and given trajectory
 
 11 couldn't allocate memory in initialise_dihedrals or initialise_autocorrelation
 
-12 User requested overwriting dihedral_member_indices by repeatedly calling initialise_dihedrals.
+12 User requested overwriting dihedral_member_indices by repeatedly calling initialise_dihedrals. Should be fine though.
 
-13 mismatch in array size
+13 mismatch in array size when invoking give_dihedrals.
 
-14 autocorrelation.inp is not correctly formatted
+14 input file for (auto)correlation module is not correctly formatted
 
 15 couldn't deallocate memory in finalise_autocorrelation
 
 16 couldn't allocate memory in initialise_autocorrelation
 
-17 molecular.inp doesn't exist
+17 molecular input file doesn't exist
 
 18 streaming general.inp not successful.
 
@@ -52,7 +52,7 @@ prealpha should run stable, with most exceptional conditions being handled. The 
 
 26 problem writing output, unspecified.
 
-27 unit already connected
+27 given unit already connected
 
 28 tmax is larger than the number of timesteps available. (or smaller than 100)
 
@@ -82,7 +82,7 @@ prealpha should run stable, with most exceptional conditions being handled. The 
 
 41 Box volume not available
 
-42 Invalid number of threads (parallelisation issue)
+42 Invalid number of threads (parallelisation issue). Can be misused to set number of threads to permissible maximum.
 
 43 Bad integer in user input
 
