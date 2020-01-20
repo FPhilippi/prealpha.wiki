@@ -130,7 +130,7 @@ prealpha should run stable, with most exceptional conditions being handled. The 
 
 65 overwriting constraint while reading molecular input file
 
-66 could not allocate memory to store filenames. Abort immediately!
+66 could not allocate memory to store filenames.
 
 67 nonstandard character not accepted.
 
@@ -170,10 +170,10 @@ prealpha should run stable, with most exceptional conditions being handled. The 
 
 85 Cannot read head of trajectory. (occurred while reading a snapshot - not recoverable)
 
-86 lonely drude particle found
+86 lonely drude particle found :(
 
 87 Failed reading the drude particles from molecular input file.
 
 88 not all drude particles have been assigned.
 
-89 using sequential read
+89 using sequential read, which is always a bad idea. Buy some RAM.
