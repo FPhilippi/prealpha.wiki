@@ -57,9 +57,9 @@ Different projections can by chosen by which the displacement vector is to be mu
 This could be e.g. '1 1 1' (giving the 'standard' 3D diffusion coefficient),
 or something like '0 0 1' (which would give only the component in z-direction).
 Two print levels are available. Default is to only print:
- - The mean squared displacement <R²>
- - The mean displacement <R>
+ - The mean squared displacement
+ - The mean displacement
 When the verbose print is requested, then the output additionally contains:
- - Drift corrected mean squared displacement <R²>-<R>²
- - All three components of the drift vector, <x>, <y>, and <z>
+ - Drift corrected mean squared displacement
+ - All three components of the drift vector
  - The number of averages taken to obtain these values.
