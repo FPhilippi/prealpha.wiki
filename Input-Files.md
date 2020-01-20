@@ -131,12 +131,10 @@ In that free-format section, the following optional subsections can be placed:
 >       masses 2
 >       a 123.4
 >       b 432.1
-
-    Furthermore, the support of drude particles can be turned on by adding:
+Furthermore, the support of drude particles can be turned on by adding:
 >       masses 1
 >       X 0.4
-
-    Note that drude particles are added to N,O,C,S,P,Li - but not H and F.
+Note that drude particles are added to N,O,C,S,P,Li - but not H and F.
  - 'constraints':
     this keyword triggers the specification of custom constraints.
     it expects an integer, which is the number of subsequent lines to read.
