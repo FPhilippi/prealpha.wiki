@@ -177,3 +177,7 @@ prealpha should run stable, with most exceptional conditions being handled. The 
 88 not all drude particles have been assigned.
 
 89 using sequential read, which is always a bad idea. Buy some RAM.
+
+90 t-value not available (student's t test)
+
+91 this feature requires assigned drude particles.
