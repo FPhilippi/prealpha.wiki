@@ -11,3 +11,5 @@ That's it already! You can now start using it. To get an idea of how the program
 `./prealpha drudes_xyz.inp drudes_vel.inp`
 
 This will give you an idea of the output and the structure of the program. You can also invoke the program without input file in the command line - it will assume that the input file is named 'general.inp'. The user interface of the program will be started if the current input file cannot be found.
+
+If you're running prealpha on your favourite supercomputer, you might want to make use of parallelisation. It is strongly advised to load the trajectory into RAM, as almost all involved calculations become prohibitively slow if the sequential read is used. prealpha requires an absolute minimum amount of RAM to store the trajectories.
