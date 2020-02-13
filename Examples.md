@@ -1,5 +1,14 @@
-# Drude particles
+# Drude Particles
 For the drude particles to be recognised by prealpha, they have to belong to the same molecule type as their respective cores. _This might need resorting of the trajectory_. Two example trajectories for [BMIM][NTf2] are given in the folder Example_drudes - one with cartesian coordinates and one with velocities. Two general input files, drudes_vel.inp and drudex_xyz.inp, can be found in the parent directory where the executable is located. Both can be invoked from the command line:
 > ./prealpha drudes_xyz.inp drudes_vel.inp
 
 The first input file assigns drudes by checking closest distances. In the example the drude-atom distances are between 0.001 and 0.09 Angström. The drude assignment is not possible for a trajectory that contains velocities. Here, the drude particles have to be assigned manually, as shown in molecular_VEL.inp in the Example_drudes folder. The required section is conveniently printed when invoking 'show_drude' with cartesian coordinates, as in 'drudes_xyz.inp'.
+
+#Estimating RAM
+If you want to estimate how much RAM you need to store your entire trajectory, you can use the output of 'show_settings', such as in the example 'drudes_xyz.inp'. Since sequential read of the trajectory is requested, the program only reads the first step (there aren't more in the example anyway), but still calculates the required RAM for the whole trajectory. In the corresponding molecular input file 'molecular.inp' in the folder 'Example_drudes', you can see that 10000 steps were specified - this could be a trajectory of 10 ns, dumped every 1ps, for example. When prealpha is invoked with the example 'drudes_xyz.inp', the following lines are shown in the settings section:
+
+>  Memory requirement for storage of entire trajectory in RAM:
+>
+>  3*30208*10000*4Byte =   3.4GB (single precision)
+
+Since there are 90624 coordinates to store, each of them taking up 4 Byte of RAM in single precision, this makes 3.4GB for the whole trajectory. Note that the whole LAMMPS trajectory would take up about 13GB of RAM!
