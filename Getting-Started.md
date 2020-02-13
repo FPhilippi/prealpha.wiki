@@ -12,4 +12,22 @@ That's it already! You can now start using it. To get an idea of how the program
 
 This will give you an idea of the output and the structure of the program. You can also invoke the program without input file in the command line - it will assume that the input file is named 'general.inp'. The user interface of the program will be started if the current input file cannot be found.
 
-If you're running prealpha on your favourite supercomputer, you might want to make use of parallelisation. It is strongly advised to load the trajectory into RAM, as almost all involved calculations become prohibitively slow if the sequential read is used. prealpha requires an absolute minimum amount of RAM to store the trajectories.
+If you're running prealpha on your favourite supercomputer, you might want to make use of parallelisation. It is strongly advised to load the trajectory into RAM, as almost all involved calculations become prohibitively slow if the sequential read is used. prealpha requires an absolute minimum amount of RAM to store the trajectories - see the "estimating RAM" section in "Examples" in this wiki on a short guidance how to calculate the required RAM.
+
+Finally, when you have loaded your trajectory in the RAM, you might want to do some analyses on it - maybe even a few in parallel. Let's say you work on a node with 48 cores, and you have four trajectories to analyse. Before invoking prealpha (e.g. in your PBS script), you should set the corresponding environment variable to the desired number of cores, in our case 48/4=12:
+
+`export OMP_NUM_THREADS=12`
+
+After that, you can invoke four instances of prealpha, and if you want redirect their output to certain output files. For that, you can use the "-d" command line argument of prealpha - if any of the command line arguments is -dsomestring, then the output from unit 6 (standard output) is redirected to a file named "somestring". In our example case, you could use:
+
+`./prealpha general1.inp -d./output1/FORTRANLOG &`
+
+`./prealpha general2.inp -d./output2/FORTRANLOG &`
+
+`./prealpha general3.inp -d./output3/FORTRANLOG &`
+
+`./prealpha general4.inp -d./output4/FORTRANLOG &`
+
+`wait`
+
+... which redirects the output into files called 'FORTRANLOG' in the folders output1 to output4. Ideally, these would be specified as output directory in the input files general1.inp to general4.inp, respectively.
