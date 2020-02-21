@@ -13,6 +13,18 @@ That's it already! You can now start using it. To get an idea of how the program
 
 This will give you an idea of the output and the structure of the program. You can also invoke the program without input file in the command line - it will assume that the input file is named 'general.inp'. The user interface of the program will be started if the current input file cannot be found.
 
+# Molecule Recognition Module
+
+You will get fed up quickly with writing molecular input files, especially if you have many different trajectories. However, there is a way to automatically write those. You need to specify '-r' in the command line, immediately followed by your trajectory file. For example:
+
+`./prealpha -r./somedirectory/sometrajectory.lmp`
+
+or
+
+`./prealpha -rsometrajectory.lmp`
+
+Will try to recognise molecules in 'sometrajectory.lmp'. Only the very first step of the trajectory is used, and lammps format is necessary (the box volume is required for Periodic Boundary Conditions). If you have very big molecules the molecule recognition might fail, because there is this one variable that speeds up things. Let me know if you have issues and I'll change it.
+
 # High Performance Computing
 If you're running prealpha on your favourite supercomputer, you might want to make use of parallelisation. It is strongly advised to load the trajectory into RAM, as almost all involved calculations become prohibitively slow if the sequential read is used. prealpha requires an absolute minimum amount of RAM to store the trajectories - see the "estimating RAM" section in "Examples" in this wiki on a short guidance how to calculate the required RAM.
 
