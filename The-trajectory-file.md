@@ -35,3 +35,5 @@ to obtain sensible results, consistent ordering is imperative.
 This is the purpose of the second line given in the example above.
 Important final note:
 For performance issues, the format is not checked during read!
+
+Note that an xyz trajectory can also be used for many analyses, and it is even possible to specify the box Volume manually using the Keyword cubic_box_edge.
