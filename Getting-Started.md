@@ -25,6 +25,8 @@ or
 
 Will try to recognise molecules in 'sometrajectory.lmp'. Only the very first step of the trajectory is used, and lammps format is necessary (the box volume is required for Periodic Boundary Conditions). If you have very big molecules the molecule recognition might fail, because there is this one variable that speeds up things. Let me know if you have issues and I'll change it.
 
+The molecular input file are written in the same directory as the trajectory, i.e. in './somedirectory' in the first example. That way, you can leave prealpha in one place.
+
 # High Performance Computing
 If you're running prealpha on your favourite supercomputer, you might want to make use of parallelisation. It is strongly advised to load the trajectory into RAM, as almost all involved calculations become prohibitively slow if the sequential read is used. prealpha requires an absolute minimum amount of RAM to store the trajectories - see the "estimating RAM" section in "Examples" in this wiki on a short guidance how to calculate the required RAM.
 
