@@ -146,6 +146,8 @@ Note that drude particles are added to N,O,C,S,P,Li - but not H and F.
     each drude particle is assigned by giving three integers (per line):
     the molecule type index - atom index core - atom index drude.
 
+The molecular input file can be **written automatically**! See also the corresponding section in 'First Steps'!
+
 # velocity correlation input file:
 The two molecules to correlate have to be given in the first line.
 'rmm-vcf' is given in the second line, indicating the type of analysis.
