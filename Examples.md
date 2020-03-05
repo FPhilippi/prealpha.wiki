@@ -18,4 +18,5 @@ This trajectory - again - contains just one timestep. It's used for three simple
 - Calculating the radius of gyration
 - Dumping dimers
 - Getting intra- and intermolecular contact distances.
+
 the 'gyradius' keyword also calculates the ensemble average of the maximum distance of any atom in a specified molecule from the centre of mass. Note that the contact distances are very expensive to compute - that's why the code is parallelised, and also 'commented out' in the input file (Everything after a 'quit' statement is ignored).
