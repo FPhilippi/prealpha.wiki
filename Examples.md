@@ -14,7 +14,7 @@ If you want to estimate how much RAM you need to store your entire trajectory, y
 Since there are 90624 coordinates to store, each of them taking up 4 Byte of RAM in single precision, this makes 3.4GB for the whole trajectory. Note that the whole LAMMPS trajectory would take up about 13GB of RAM!
 
 # The BMIMTFSI example trajectory (xyz)
-This trajectory - again - contains just one timestep. It's used for three simple examples:
+This trajectory - again - contains just one timestep. It is in xyz format, but that's not a problem since you can specifiy the box boundaries manually, as is done in `generalxyz.inp`. This time, a warning will be printed, because prealpha is not sure whether there are coordinates or velocities stored in the trajectory. The input file is used for three simple examples:
 - Calculating the radius of gyration
 - Dumping dimers
 - Getting intra- and intermolecular contact distances.
