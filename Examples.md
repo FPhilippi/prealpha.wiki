@@ -9,7 +9,7 @@ If you want to estimate how much RAM you need to store your entire trajectory, y
 
 >  Memory requirement for storage of entire trajectory in RAM:
 >
->  3*30208*10000*4Byte =   3.4GB (single precision)
+>  3x30208x10000x4Byte =   3.4GB (single precision)
 
 Since there are 90624 coordinates to store, each of them taking up 4 Byte of RAM in single precision, this makes 3.4GB for the whole trajectory. Note that the whole LAMMPS trajectory would take up about 13GB of RAM!
 
