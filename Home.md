@@ -1,4 +1,4 @@
-"prealpha" is a tool to analyse and process trajectories from molecular dynamics simulations.
+[prealpha](https://github.com/FPhilippi/prealpha) is a tool to analyse and process trajectories from molecular dynamics simulations.
 
 When prealpha is invoked, any command line arguments will be treated as general input files.
 For every valid one of these input files, the main program runs once.
