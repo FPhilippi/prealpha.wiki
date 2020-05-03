@@ -30,7 +30,7 @@ Will try to recognise molecules in 'sometrajectory.lmp'. Only the very first ste
 The molecular input file are written in the same directory as the trajectory, i.e. in './somedirectory/' in the first example. That way, you can leave prealpha in one place.
 
 # High Performance Computing
-If you're running prealpha on your favourite supercomputer, you might want to make use of parallelisation. It is strongly advised to load the trajectory into RAM, as almost all involved calculations become prohibitively slow if the sequential read is used. prealpha requires an absolute minimum amount of RAM to store the trajectories - see the "estimating RAM" section in "Examples" in this wiki on a short guidance how to calculate the required RAM.
+If you're running prealpha on your favourite supercomputer, you might want to make use of parallelisation. It is strongly advised to load the trajectory into RAM, as almost all involved calculations become prohibitively slow if the sequential read is used. prealpha requires an absolute minimum amount of RAM to store the trajectories - see the ["estimating RAM"](https://github.com/FPhilippi/prealpha/wiki/Examples#estimating-ram) section in "Examples" in this wiki on a short guidance how to calculate the required RAM.
 
 Finally, when you have loaded your trajectory in the RAM, you might want to do some analyses on it - maybe even a few in parallel. Let's say you work on a node with 48 cores, and you have four trajectories to analyse. Before invoking prealpha (e.g. in your PBS script), you should set the corresponding environment variable to the desired number of cores, in our case 48/4=12:
 
