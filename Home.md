@@ -1,4 +1,4 @@
-Note: noone reads the wiki, so they will no longer be updated from 2021 on. I collated the information in 'prealpha_manual.pdf'.
+Note: noone reads the wiki, so these pages will no longer be updated from 2021 on. I collated the information in 'prealpha_manual.pdf'.
 
 [prealpha](https://github.com/FPhilippi/prealpha) is a tool to analyse and process trajectories from molecular dynamics simulations.
 
